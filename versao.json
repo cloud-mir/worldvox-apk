@@ -1,16 +1,17 @@
 {
-    "codigo": 6,
+    "codigo": 7,
     "minimo": 0,
-    "versao": "0.5",
-    "arquivo": "WorldVox-0.5.apk",
-    "sha256": "8588a90e0ee19d1252332e0be141611b855e672b8281cd889c3de8cedb6394a3",
-    "bytes": 78899993,
+    "versao": "0.5.1",
+    "arquivo": "WorldVox-0.5.1.apk",
+    "sha256": "89f25fcfbf2dd89e04714a4e42a7e7458dfd5e521fa58145b90fe9f1e7269d06",
+    "bytes": 79484595,
     "novidades": [
-        "Crie o seu personagem: homem ou mulher, com 31 ajustes de rosto e corpo, altura, pele, olhos, sobrancelha, cabelo e barba.",
-        "Cabelo comprido, rabo de cavalo e tranças balançam conforme você se mexe.",
-        "Roupas para combinar: 5 partes de cima, 4 calças e 4 botas, todas com troca de cor.",
-        "6 jeitos de andar: normal, firme, elegante, animado, pesado e militar.",
-        "A tela de criação abre na primeira vez no MUNDO NOVO. Depois, mude quando quiser no botão PERSONAGEM do menu inicial.",
-        "O botão SORTEAR cria um personagem ao acaso."
+        "Rolar: botão ROLAR para escapar dos golpes. Durante quase todo o giro o zumbi não acerta você.",
+        "Defender: com uma espada feita, segure o botão DEFENDER. O golpe entra com só 1/4 da força.",
+        "Golpes em sequência: 4 golpes diferentes com a espada e 7 com a mão, entre socos e chutes.",
+        "Escalar: ande contra um barranco ou saia de um buraco e o personagem sobe sozinho.",
+        "Subir em árvores: de frente para o tronco, aperte PULAR para agarrar. Para a frente sobe, para trás desce, PULAR solta.",
+        "Cada personagem tem a sua pose parada e o seu jeito de correr, e o nado ficou mais natural.",
+        "Tudo isso vale no MUNDO NOVO."
     ]
 }
