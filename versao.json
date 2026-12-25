@@ -1,11 +1,16 @@
 {
-    "codigo": 4,
+    "codigo": 5,
     "minimo": 0,
-    "versao": "0.3.1",
-    "arquivo": "WorldVox-0.3.1.apk",
-    "sha256": "96b9a91708e046b18011134d4a4536310da3fa14f18b1960d4132e5a8c043f1c",
-    "bytes": 45852417,
+    "versao": "0.4",
+    "arquivo": "WorldVox-0.4.apk",
+    "sha256": "abbcd292f9318432f82a690adb585596b2943d1e064d8d223d1204fff0196c39",
+    "bytes": 45918849,
     "novidades": [
-        "As árvores do mundo novo agora aparecem no celular: antes elas estavam lá, mas invisíveis."
+        "Mundo novo com sobrevivência: agora ele tem fome, vida, animais, zumbis, minérios e frutas.",
+        "Pedras de carvão e ferro: a maioria fica no chão das cavernas. Quebre com a picareta.",
+        "Moitas de amora, pitanga e acerola para colher e comer; dão fruta de novo em 4 minutos.",
+        "Vacas, porcos e ovelhas andam pelos gramados e dão carne, couro e lã.",
+        "À noite os zumbis saem do chão, perseguem pelo barulho e queimam quando o sol nasce.",
+        "A bolha da mira some quando você aponta para um minério, uma moita ou um zumbi."
     ]
 }
