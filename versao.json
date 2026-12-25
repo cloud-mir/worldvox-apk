@@ -1,0 +1,11 @@
+{
+    "codigo": 2,
+    "minimo": 0,
+    "versao": "0.2",
+    "arquivo": "WorldVox-0.2.apk",
+    "sha256": "3d90ea2cfd2da811da7ce633393e2923a985ab58ed8bfd22e66c0566686d49cd",
+    "bytes": 45647475,
+    "novidades": [
+        "O jogo agora se atualiza sozinho: ao abrir, ele avisa quando há versão nova."
+    ]
+}
