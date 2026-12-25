@@ -1,14 +1,11 @@
 {
-    "codigo": 3,
+    "codigo": 4,
     "minimo": 0,
-    "versao": "0.3",
-    "arquivo": "WorldVox-0.3.apk",
-    "sha256": "949d49fb6026096ab5640fc9f9bc318eef3e47f8d4b0bc5fab81703e3e892af0",
-    "bytes": 45850853,
+    "versao": "0.3.1",
+    "arquivo": "WorldVox-0.3.1.apk",
+    "sha256": "96b9a91708e046b18011134d4a4536310da3fa14f18b1960d4132e5a8c043f1c",
+    "bytes": 45852417,
     "novidades": [
-        "MUNDO NOVO no menu (em teste): planeta 10 vezes maior, com montanhas, cavernas e mar.",
-        "Nele já dá para andar, nadar, mergulhar, cavar buracos redondos, pôr terra e cortar árvores.",
-        "Você entra no mundo novo com uma cópia da sua mochila.",
-        "O mundo atual continua igual, com tudo o que você construiu."
+        "As árvores do mundo novo agora aparecem no celular: antes elas estavam lá, mas invisíveis."
     ]
 }
