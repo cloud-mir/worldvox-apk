@@ -2,6 +2,6 @@
 
 Versão de teste do jogo. Baixe no celular e instale:
 
-**[Baixar WorldVox 0.4](https://github.com/cloud-mir/worldvox-apk/raw/main/WorldVox-0.4.apk)** (44 MB, Android 8 ou mais novo, 64 bits)
+**[Baixar WorldVox 0.5](https://github.com/cloud-mir/worldvox-apk/raw/main/WorldVox-0.5.apk)** (75 MB, Android 8 ou mais novo, 64 bits)
 
 Depois de instalado, o jogo avisa sozinho quando há versão nova.
