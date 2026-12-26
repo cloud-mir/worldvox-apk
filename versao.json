@@ -1,17 +1,19 @@
 {
-    "codigo": 8,
+    "codigo": 9,
     "minimo": 0,
-    "versao": "0.5.2",
-    "arquivo": "WorldVox-0.5.2.apk",
-    "sha256": "2a5fff193bd030af19496a8e4703c6ea6d21b9842f42e3c0192da63c6409922e",
-    "bytes": 83648035,
+    "versao": "0.6",
+    "arquivo": "WorldVox-0.6.apk",
+    "sha256": "3761b77b00fc4cf6b91cd1895c065ed35af004d89eb9f2274f04fbaca4b1014c",
+    "bytes": 83699711,
     "novidades": [
-        "Armaduras no corpo: capacete, armadura e botas de madeira, ferro e ouro agora aparecem no personagem, no homem e na mulher.",
-        "Cada peça aparece separada e se ajusta ao corpo que você criou: músculo, peso, ombros e quadril.",
-        "Com a armadura, o personagem veste uma cota de malha por baixo. Ao tirar, volta a roupa que você escolheu.",
-        "Mochilas nas costas: a de folhas, a de couro e a militar, cada uma com o seu modelo.",
-        "Com mochila, a picareta e o machado ficam presos nas laterais dela.",
-        "O ferro e o ouro refletem o céu e o sol.",
-        "Tudo isso vale no MUNDO NOVO."
+        "Construção no MUNDO NOVO: pisos, paredes, portas, telhados e escadas, com as mesmas regras do mundo antigo.",
+        "Bancada de ferreiro, bancada de materiais, baú e cama também podem ser montados no MUNDO NOVO.",
+        "Baú inicial: na primeira vez, aparecem perto de você um ou mais baús com o material de tudo que você construiu no mundo antigo. As construções de lá continuam no lugar.",
+        "Cama: o primeiro toque em USAR marca onde você renasce; o segundo, à noite, dorme até de manhã.",
+        "Dentro de casa a câmera não atravessa mais as paredes.",
+        "O capim e as moitas não atravessam o piso, e nenhuma árvore brota embaixo da casa.",
+        "Madeira, pedra e folhas das construções agora têm relevo, e a brasa da bancada de ferreiro brilha.",
+        "Mirar numa telha ou numa escada ficou mais certeiro, e a parede atrás do personagem não atrapalha mais a mira.",
+        "Bancadas, baús e camas não atravessam mais a parede ao serem colocados."
     ]
 }
