@@ -1,18 +1,15 @@
 {
-    "codigo": 13,
+    "codigo": 14,
     "minimo": 0,
-    "versao": "0.9.1",
-    "arquivo": "WorldVox-0.9.1.apk",
-    "sha256": "241f7494e9e40be0de06866d42bb831e9e186054a9fa0754b1fcefa7dfbff561",
-    "bytes": 83739775,
+    "versao": "0.10",
+    "arquivo": "WorldVox-0.10.apk",
+    "sha256": "ab99e10ed3f0ae7770c081d4f46e202074a676631cfb1eda447c2cf3389aef98",
+    "bytes": 83786339,
     "novidades": [
-        "Corrigido o erro que aparecia na tela ao iniciar o jogo e ao comer.",
-        "Combos no ar: agora cada toque em USAR dá um golpe, e o toque seguinte já emenda o próximo, mesmo sem inimigo na frente. Não precisa mais segurar.",
-        "Para cavar com a mão ou com a espada, segure USAR. Machado e picareta continuam iguais.",
-        "Depois de lutar o personagem fica em guarda por 3 segundos e volta ao normal. Se andar, correr ou pular, volta na hora.",
-        "A cintura do personagem não se deforma mais ao bater.",
-        "A cabeça do personagem não brilha mais no escuro, e a luz dos zumbis foi corrigida.",
-        "Menos travadas ao andar pelo mundo: o jogo prepara mais coisas durante o carregamento e só desenha as árvores que você está vendo.",
-        "Se o celular não der conta, o jogo baixa um pouco a nitidez sozinho para ficar mais liso."
+        "Agora você pode ter vários mundos: toque em JOGAR para ver a lista, criar, entrar, editar ou apagar.",
+        "Cada mundo novo tem um planeta diferente, com outro relevo, outras cavernas, outros bosques e outro lugar para começar.",
+        "Ao criar um mundo você escolhe o nome, a senha e se ele fica oculto. A senha e o oculto vão valer quando os amigos puderem entrar pela internet.",
+        "O mundo que você já tinha continua na lista com tudo o que construiu. Dá para mudar o nome dele em EDITAR.",
+        "Cada mundo guarda a própria mochila, casas, baús e cama. Tudo fica salvo só no seu aparelho."
     ]
 }
