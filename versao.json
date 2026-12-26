@@ -1,15 +1,15 @@
 {
-    "codigo": 11,
+    "codigo": 12,
     "minimo": 0,
-    "versao": "0.8",
-    "arquivo": "WorldVox-0.8.apk",
-    "sha256": "c9b7c1b0eda980330f94ab74c631bf8abda96477e8fce106a2f765ad2be79c4f",
-    "bytes": 83750413,
+    "versao": "0.9",
+    "arquivo": "WorldVox-0.9.apk",
+    "sha256": "eb7d6118368baead8260b17cc509a785825a78b45994f45e3b1dcd3ccc6b84b5",
+    "bytes": 83837183,
     "novidades": [
-        "Agora existe um mundo só: o menu tem um botão JOGAR, que abre direto o planeta novo. O mundo antigo de blocos saiu do jogo; o que você salvou nele continua guardado no aparelho.",
-        "Cuidado com a altura: cair de mais de 6 metros machuca, e uma queda muito alta mata. Cair na água funda não machuca.",
-        "Zumbis agora quebram a sua casa! Se ouvirem barulho lá dentro, batem na parede até derrubar: a de madeira aguenta 14 golpes, a de pedra 32 e o telhado de folhas 5.",
-        "Ficou quieto ou andou agachado? A maioria dos zumbis desiste e vai embora.",
-        "Ao reviver longe de onde morreu, o jogo espera o terreno ficar pronto antes de você voltar."
+        "Chegou a tocha! Faça na mochila com 1 madeira e 1 carvão (rende 2), ponha num atalho e ela ilumina a noite e as cavernas. Cada uma dura um dia na mão.",
+        "Segure USAR para fincar a tocha no chão, no piso ou na parede: ali ela não se gasta. Um toque em USAR mirando nela pega de volta.",
+        "Fogo! Um toque em USAR com a tocha incendeia o capim, as moitas e as árvores. O fogo se espalha, deixa o chão queimado, e o capim volta depois de um tempo.",
+        "Bater com a tocha põe fogo em zumbis e animais, e quem passa pelas chamas também queima. Você também: não pise no fogo.",
+        "A tocha apaga na água. Encoste a tocha apagada num fogo, ou use 1 carvão em CRIAR, para acender de novo."
     ]
 }
