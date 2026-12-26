@@ -1,15 +1,15 @@
 {
-    "codigo": 10,
+    "codigo": 11,
     "minimo": 0,
-    "versao": "0.7",
-    "arquivo": "WorldVox-0.7.apk",
-    "sha256": "3df0a225f351e317844c5107bae579fc5f17452bef905f64ba17db6cb42a7cb8",
-    "bytes": 86376402,
+    "versao": "0.8",
+    "arquivo": "WorldVox-0.8.apk",
+    "sha256": "c9b7c1b0eda980330f94ab74c631bf8abda96477e8fce106a2f765ad2be79c4f",
+    "bytes": 83750413,
     "novidades": [
-        "Árvores novas no MUNDO NOVO: carvalhos, faias, bétulas (verdes e douradas), pinheiros e abetos, com folhas recortadas que tremem com o vento.",
-        "Cada lugar tem a sua mata: pinheiros no alto das montanhas, bosques de bétula, e carvalhos e faias nos vales.",
-        "As copas acendem contra o sol e ganham sombra por dentro.",
-        "O MUNDO NOVO abre bem mais rápido.",
-        "Ao subir numa árvore, as folhas coladas na câmera somem aos poucos para você enxergar."
+        "Agora existe um mundo só: o menu tem um botão JOGAR, que abre direto o planeta novo. O mundo antigo de blocos saiu do jogo; o que você salvou nele continua guardado no aparelho.",
+        "Cuidado com a altura: cair de mais de 6 metros machuca, e uma queda muito alta mata. Cair na água funda não machuca.",
+        "Zumbis agora quebram a sua casa! Se ouvirem barulho lá dentro, batem na parede até derrubar: a de madeira aguenta 14 golpes, a de pedra 32 e o telhado de folhas 5.",
+        "Ficou quieto ou andou agachado? A maioria dos zumbis desiste e vai embora.",
+        "Ao reviver longe de onde morreu, o jogo espera o terreno ficar pronto antes de você voltar."
     ]
 }
