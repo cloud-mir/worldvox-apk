@@ -1,15 +1,18 @@
 {
-    "codigo": 12,
+    "codigo": 13,
     "minimo": 0,
-    "versao": "0.9",
-    "arquivo": "WorldVox-0.9.apk",
-    "sha256": "eb7d6118368baead8260b17cc509a785825a78b45994f45e3b1dcd3ccc6b84b5",
-    "bytes": 83837183,
+    "versao": "0.9.1",
+    "arquivo": "WorldVox-0.9.1.apk",
+    "sha256": "241f7494e9e40be0de06866d42bb831e9e186054a9fa0754b1fcefa7dfbff561",
+    "bytes": 83739775,
     "novidades": [
-        "Chegou a tocha! Faça na mochila com 1 madeira e 1 carvão (rende 2), ponha num atalho e ela ilumina a noite e as cavernas. Cada uma dura um dia na mão.",
-        "Segure USAR para fincar a tocha no chão, no piso ou na parede: ali ela não se gasta. Um toque em USAR mirando nela pega de volta.",
-        "Fogo! Um toque em USAR com a tocha incendeia o capim, as moitas e as árvores. O fogo se espalha, deixa o chão queimado, e o capim volta depois de um tempo.",
-        "Bater com a tocha põe fogo em zumbis e animais, e quem passa pelas chamas também queima. Você também: não pise no fogo.",
-        "A tocha apaga na água. Encoste a tocha apagada num fogo, ou use 1 carvão em CRIAR, para acender de novo."
+        "Corrigido o erro que aparecia na tela ao iniciar o jogo e ao comer.",
+        "Combos no ar: agora cada toque em USAR dá um golpe, e o toque seguinte já emenda o próximo, mesmo sem inimigo na frente. Não precisa mais segurar.",
+        "Para cavar com a mão ou com a espada, segure USAR. Machado e picareta continuam iguais.",
+        "Depois de lutar o personagem fica em guarda por 3 segundos e volta ao normal. Se andar, correr ou pular, volta na hora.",
+        "A cintura do personagem não se deforma mais ao bater.",
+        "A cabeça do personagem não brilha mais no escuro, e a luz dos zumbis foi corrigida.",
+        "Menos travadas ao andar pelo mundo: o jogo prepara mais coisas durante o carregamento e só desenha as árvores que você está vendo.",
+        "Se o celular não der conta, o jogo baixa um pouco a nitidez sozinho para ficar mais liso."
     ]
 }
