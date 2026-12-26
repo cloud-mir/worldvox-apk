@@ -1,17 +1,17 @@
 {
-    "codigo": 7,
+    "codigo": 8,
     "minimo": 0,
-    "versao": "0.5.1",
-    "arquivo": "WorldVox-0.5.1.apk",
-    "sha256": "89f25fcfbf2dd89e04714a4e42a7e7458dfd5e521fa58145b90fe9f1e7269d06",
-    "bytes": 79484595,
+    "versao": "0.5.2",
+    "arquivo": "WorldVox-0.5.2.apk",
+    "sha256": "2a5fff193bd030af19496a8e4703c6ea6d21b9842f42e3c0192da63c6409922e",
+    "bytes": 83648035,
     "novidades": [
-        "Rolar: botão ROLAR para escapar dos golpes. Durante quase todo o giro o zumbi não acerta você.",
-        "Defender: com uma espada feita, segure o botão DEFENDER. O golpe entra com só 1/4 da força.",
-        "Golpes em sequência: 4 golpes diferentes com a espada e 7 com a mão, entre socos e chutes.",
-        "Escalar: ande contra um barranco ou saia de um buraco e o personagem sobe sozinho.",
-        "Subir em árvores: de frente para o tronco, aperte PULAR para agarrar. Para a frente sobe, para trás desce, PULAR solta.",
-        "Cada personagem tem a sua pose parada e o seu jeito de correr, e o nado ficou mais natural.",
+        "Armaduras no corpo: capacete, armadura e botas de madeira, ferro e ouro agora aparecem no personagem, no homem e na mulher.",
+        "Cada peça aparece separada e se ajusta ao corpo que você criou: músculo, peso, ombros e quadril.",
+        "Com a armadura, o personagem veste uma cota de malha por baixo. Ao tirar, volta a roupa que você escolheu.",
+        "Mochilas nas costas: a de folhas, a de couro e a militar, cada uma com o seu modelo.",
+        "Com mochila, a picareta e o machado ficam presos nas laterais dela.",
+        "O ferro e o ouro refletem o céu e o sol.",
         "Tudo isso vale no MUNDO NOVO."
     ]
 }
