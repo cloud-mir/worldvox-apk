@@ -1,15 +1,14 @@
 {
-    "codigo": 14,
+    "codigo": 15,
     "minimo": 0,
-    "versao": "0.10",
-    "arquivo": "WorldVox-0.10.apk",
-    "sha256": "ab99e10ed3f0ae7770c081d4f46e202074a676631cfb1eda447c2cf3389aef98",
-    "bytes": 83786339,
+    "versao": "0.11",
+    "arquivo": "WorldVox-0.11.apk",
+    "sha256": "a76d209a851847c979d5440b65905b6016cbd3362881a89a20daf9ad7be28347",
+    "bytes": 83800079,
     "novidades": [
-        "Agora você pode ter vários mundos: toque em JOGAR para ver a lista, criar, entrar, editar ou apagar.",
-        "Cada mundo novo tem um planeta diferente, com outro relevo, outras cavernas, outros bosques e outro lugar para começar.",
-        "Ao criar um mundo você escolhe o nome, a senha e se ele fica oculto. A senha e o oculto vão valer quando os amigos puderem entrar pela internet.",
-        "O mundo que você já tinha continua na lista com tudo o que construiu. Dá para mudar o nome dele em EDITAR.",
-        "Cada mundo guarda a própria mochila, casas, baús e cama. Tudo fica salvo só no seu aparelho."
+        "Agora dá para entrar na sua conta do site dentro do jogo, ou criar uma: toque em ENTRAR NA CONTA no menu.",
+        "Com a conta, os zumbis que você derrota e o seu tempo de jogo entram sozinhos no ranking do site.",
+        "O que já estava no seu ranking não se perde: o jogo soma. Sem internet, ele guarda e manda depois.",
+        "Jogar sozinho continua funcionando sem conta e sem internet."
     ]
 }
