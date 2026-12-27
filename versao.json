@@ -1,14 +1,18 @@
 {
-    "codigo": 15,
+    "codigo": 16,
     "minimo": 0,
-    "versao": "0.11",
-    "arquivo": "WorldVox-0.11.apk",
-    "sha256": "a76d209a851847c979d5440b65905b6016cbd3362881a89a20daf9ad7be28347",
-    "bytes": 83800079,
+    "versao": "0.12",
+    "arquivo": "WorldVox-0.12.apk",
+    "sha256": "1b32a02af7a6743e6c076a2e86861489ead7e6bbe05d7a6fa8f076a3f14b1e72",
+    "bytes": 84732803,
     "novidades": [
-        "Agora dá para entrar na sua conta do site dentro do jogo, ou criar uma: toque em ENTRAR NA CONTA no menu.",
-        "Com a conta, os zumbis que você derrota e o seu tempo de jogo entram sozinhos no ranking do site.",
-        "O que já estava no seu ranking não se perde: o jogo soma. Sem internet, ele guarda e manda depois.",
-        "Jogar sozinho continua funcionando sem conta e sem internet."
+        "Jogue com amigos: ao entrar no seu mundo, escolha JOGAR SOZINHO ou ABRIR PARA AMIGOS. Também dá para abrir pela pausa.",
+        "Para entrar no mundo de um amigo, toque em MUNDOS e depois em SALAS DE AMIGOS, escolha a sala e digite a senha.",
+        "Sala oculta não aparece na lista: toque em SALA OCULTA e digite o nome e a senha.",
+        "Cabem até 8 jogadores. É preciso entrar na conta do site. Jogar sozinho continua sem conta e sem internet.",
+        "Você vê o personagem, a armadura, a arma e o nome de cada amigo, conversa pelo botão CHAT e pode lutar contra eles.",
+        "O mundo continua salvo só no aparelho do dono. Quando ele sai, a sala fecha. Se a internet cair, a sala tenta voltar sozinha.",
+        "Por enquanto só o dono cava e constrói, e o visitante não vê zumbis nem animais. Isso chega na próxima parte.",
+        "A primeira conexão do dia pode demorar cerca de um minuto, enquanto o servidor acorda."
     ]
 }
