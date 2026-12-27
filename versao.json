@@ -1,18 +1,20 @@
 {
-    "codigo": 17,
+    "codigo": 18,
     "minimo": 0,
-    "versao": "0.13",
-    "arquivo": "WorldVox-0.13.apk",
-    "sha256": "2f80f086adade7f0208d5305b5751fa9c54e0495e77d789f62fdb97220abed11",
-    "bytes": 84777991,
+    "versao": "0.14",
+    "arquivo": "WorldVox-0.14.apk",
+    "sha256": "85426e53d70d14ca7658e9bff1a4ea49decff6e0a0948a1a4542a72d5133511c",
+    "bytes": 84856431,
     "novidades": [
-        "O mundo da sala agora muda ao vivo para todos: seus amigos também cavam, colocam terra, constroem, abrem portas, cortam árvores e colhem.",
-        "Baús são de todos. Só um jogador mexe em cada baú por vez, e o jogo avisa quem está usando.",
-        "Zumbis e animais aparecem para todos. O zumbi persegue o jogador mais perto, e quem dá o último golpe ganha o abate ou a carne.",
-        "Com amigos por perto, vêm mais zumbis à noite.",
-        "As tochas dos amigos iluminam de verdade, e o fogo aparece para todos.",
-        "O visitante agora sente fome, e a comida e os itens dele nesse mundo ficam guardados com o dono da sala.",
-        "Se a internet de alguém cair, ao voltar ele recebe o que mudou enquanto esteve fora.",
-        "Para jogar juntos, todos precisam estar na versão 0.13."
+        "Chegaram os níveis! Você ganha experiência vencendo zumbis, caçando, minerando, cortando árvores, colhendo e criando itens, do nível 1 ao 70.",
+        "Cada nível dá 1 ponto para melhorar Força, Agilidade, Inteligência, Ataque, Defesa ou Armadura. Toque em \"Nv\" embaixo da vida para usar (tecla N no PC).",
+        "Força aumenta a vida, Agilidade deixa você mais rápido e faz esquivar, Ataque aumenta o dano e Defesa protege.",
+        "No nível 30 você escolhe uma classe. A primeira é o Guerreiro; Mago e Arqueiro vêm depois.",
+        "O Guerreiro tem 5 habilidades: Ataque pesado, Ataque de escudo, Fortaleza, Refletir e Fúria giratória. Elas abrem nos níveis 30, 40, 50, 60 e 70.",
+        "Ultimato: cause dano para carregar e vire a forma de guerreiro por 50 segundos, com +200 em todos os atributos.",
+        "Cuidado: morrer faz perder 3 níveis.",
+        "Nas salas, seus amigos veem as suas habilidades, e quem vence o zumbi ganha a experiência.",
+        "O ranking do site agora mostra o seu nível e a sua classe. Vale o maior nível que você já alcançou.",
+        "Para jogar juntos com tudo funcionando, todos precisam estar na versão 0.14."
     ]
 }
