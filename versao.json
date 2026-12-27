@@ -1,18 +1,18 @@
 {
-    "codigo": 16,
+    "codigo": 17,
     "minimo": 0,
-    "versao": "0.12",
-    "arquivo": "WorldVox-0.12.apk",
-    "sha256": "1b32a02af7a6743e6c076a2e86861489ead7e6bbe05d7a6fa8f076a3f14b1e72",
-    "bytes": 84732803,
+    "versao": "0.13",
+    "arquivo": "WorldVox-0.13.apk",
+    "sha256": "2f80f086adade7f0208d5305b5751fa9c54e0495e77d789f62fdb97220abed11",
+    "bytes": 84777991,
     "novidades": [
-        "Jogue com amigos: ao entrar no seu mundo, escolha JOGAR SOZINHO ou ABRIR PARA AMIGOS. Também dá para abrir pela pausa.",
-        "Para entrar no mundo de um amigo, toque em MUNDOS e depois em SALAS DE AMIGOS, escolha a sala e digite a senha.",
-        "Sala oculta não aparece na lista: toque em SALA OCULTA e digite o nome e a senha.",
-        "Cabem até 8 jogadores. É preciso entrar na conta do site. Jogar sozinho continua sem conta e sem internet.",
-        "Você vê o personagem, a armadura, a arma e o nome de cada amigo, conversa pelo botão CHAT e pode lutar contra eles.",
-        "O mundo continua salvo só no aparelho do dono. Quando ele sai, a sala fecha. Se a internet cair, a sala tenta voltar sozinha.",
-        "Por enquanto só o dono cava e constrói, e o visitante não vê zumbis nem animais. Isso chega na próxima parte.",
-        "A primeira conexão do dia pode demorar cerca de um minuto, enquanto o servidor acorda."
+        "O mundo da sala agora muda ao vivo para todos: seus amigos também cavam, colocam terra, constroem, abrem portas, cortam árvores e colhem.",
+        "Baús são de todos. Só um jogador mexe em cada baú por vez, e o jogo avisa quem está usando.",
+        "Zumbis e animais aparecem para todos. O zumbi persegue o jogador mais perto, e quem dá o último golpe ganha o abate ou a carne.",
+        "Com amigos por perto, vêm mais zumbis à noite.",
+        "As tochas dos amigos iluminam de verdade, e o fogo aparece para todos.",
+        "O visitante agora sente fome, e a comida e os itens dele nesse mundo ficam guardados com o dono da sala.",
+        "Se a internet de alguém cair, ao voltar ele recebe o que mudou enquanto esteve fora.",
+        "Para jogar juntos, todos precisam estar na versão 0.13."
     ]
 }
