@@ -1,20 +1,20 @@
 {
-    "codigo": 22,
+    "codigo": 23,
     "minimo": 0,
-    "versao": "0.18",
-    "arquivo": "WorldVox-0.18.apk",
-    "sha256": "b72e6d6b5a982c0f1aefcb473c629cced49b231932e82c13958bda860063a9de",
-    "bytes": 96367578,
+    "versao": "0.19",
+    "arquivo": "WorldVox-0.19.apk",
+    "sha256": "93bd4712f87f0dce21efb0c6682a8a1a97c95c113c9a9b404a51447a2fd1ad89",
+    "bytes": 96555282,
     "novidades": [
-        "Rádio de campo: fabrique na forja, coloque no chão e aperte USAR. Gire o botão e procure alguém nas frequências.",
-        "Alguém está pedindo socorro lá de cima! Responda ao chamado e veja a conversa com o viajante, com voz e legendas.",
-        "Capítulo 2: sete dias depois do chamado, a nave do viajante cai perto de você, abre uma vala no chão e solta fumaça.",
-        "Vá até os destroços, abra a cabine, pegue o traje espacial e dê um enterro digno ao viajante.",
-        "Conserte a nave com 150 restos de metal (o que os zumbis deixam) e fique com ela: é um novo caminho para a primeira nave.",
-        "Você pode ir colocando a sucata aos poucos. Nas salas, os amigos ajudam no conserto e todos veem a queda.",
-        "Continua valendo fabricar a nave na forja, para quem preferir.",
-        "Sons novos: chiado e sinais do rádio, a nave caindo, metal rangendo.",
-        "Correção: o botão IR PARA CASA deixava a nave parada no ar quando a casa estava perto e atrás dela.",
-        "Correção: se a sua conta cair durante uma visita, o jogo volta para a tela de salas."
+        "Rios e córregos nascem nas montanhas e correm até o mar",
+        "Cachoeiras: a água cai em degraus nas serras, com espuma, névoa e som que fica mais forte de perto",
+        "Todo mundo novo tem um rio perto de onde você começa",
+        "A correnteza leva você rio abaixo. Dá para nadar contra ela, mas não para subir uma cachoeira",
+        "Dá para descer a cachoeira nadando: a água de baixo segura a queda",
+        "Animais e zumbis andam mais devagar no rio e são levados pela água, que também apaga o fogo deles",
+        "Seus mundos antigos ganham rios na primeira vez que abrir, longe das suas casas, naves e escavações",
+        "Nas salas, todos veem os mesmos rios do dono do mundo",
+        "O céu voltou a ter nuvens, o mar ganhou ondas e o gramado ganhou tons diferentes",
+        "Para jogar com amigos, todos precisam estar na versão 0.19"
     ]
 }
