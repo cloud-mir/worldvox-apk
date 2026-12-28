@@ -1,20 +1,18 @@
 {
-    "codigo": 19,
+    "codigo": 20,
     "minimo": 0,
-    "versao": "0.15",
-    "arquivo": "WorldVox-0.15.apk",
-    "sha256": "360438df18972d2c1f873050cc70e3d58a7178de8a4fc2f54b6c93c272d6f399",
-    "bytes": 91289115,
+    "versao": "0.16",
+    "arquivo": "WorldVox-0.16.apk",
+    "sha256": "2270a5e93d9fe86aded4778753e3449e2cd7246fd961fb5fd3e262c06a4be322",
+    "bytes": 92220755,
     "novidades": [
-        "O jogo ganhou som! Música de dia, de noite, na luta e na caverna, trocando sozinha conforme o que acontece.",
-        "Passos diferentes em grama, terra, areia, neve, pedra e piso de casa.",
-        "Cavar, cortar árvore, colocar bloco, construir, abrir porta e baú: tudo faz barulho.",
-        "Zumbis rosnam, gritam quando veem você e fazem som ao atacar. Dá para ouvir de que lado eles vêm.",
-        "Vacas, porcos e ovelhas têm voz.",
-        "Pássaros de dia, insetos e coruja à noite, vento mais forte no alto, ondas na praia e som debaixo d'água.",
-        "Fogo e tochas estalam, e as habilidades do Guerreiro têm som próprio.",
-        "Voz masculina ou feminina ao se machucar, conforme o seu personagem.",
-        "Nas salas, você ouve os passos, os golpes e as habilidades dos amigos por perto.",
-        "Em Configurações > Áudio você escolhe o volume de efeitos, ambiente, monstros, animais e música."
+        "Céu de verdade à noite: 3.249 estrelas reais e a Via Láctea, girando junto com o planeta.",
+        "A Lua agora tem crateras e muda de fase: vai de nova a cheia em 8 dias. Com Lua cheia a noite fica mais clara.",
+        "O Sol também ganhou textura.",
+        "A cada 7 dias de jogo cai um meteoro perto de você! Um aviso aparece 25 segundos antes.",
+        "O meteoro abre uma cratera e deixa uma Rocha lunar brilhante. Quebre com a picareta para guardar os pedaços.",
+        "Cuidado: o barulho acorda uma horda de 15 zumbis, que não queimam no sol e caçam você por 4 minutos.",
+        "Nas salas, todos veem o mesmo meteoro, a mesma cratera e enfrentam a horda juntos.",
+        "Nova aba Créditos em Configurações."
     ]
 }
