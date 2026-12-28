@@ -1,20 +1,23 @@
 {
-    "codigo": 24,
+    "codigo": 25,
     "minimo": 0,
-    "versao": "0.20",
-    "arquivo": "WorldVox-0.20.apk",
-    "sha256": "6ac98ccf740ec4709ba704d513417c84a6487e6189e710d2519278cd5aa36d67",
-    "bytes": 96647514,
+    "versao": "0.21",
+    "arquivo": "WorldVox-0.21.apk",
+    "sha256": "5212f48cc7fabcb4565baacfd980707562196565c378cdf8cfa86c71a8987ec9",
+    "bytes": 96698982,
     "novidades": [
-        "Petróleo: 12 cavernas pelo planeta, cada uma com um lago preto borbulhando no fundo",
-        "Procure poças de óleo no chão: elas mostram a entrada do túnel que desce até o lago. Leve uma tocha!",
-        "Todo mundo novo tem uma caverna de petróleo não muito longe de onde você começa",
-        "Balde novo (bancada de ferreiro, 2 lingotes): com ele na mão, mire no lago e toque USAR. Segurando, enche sem parar",
-        "Bancada de refinaria nova, na lista Criar: transforma petróleo em gasolina para a nave",
-        "1 petróleo faz 2 bolsas de gasolina; em lote, 5 fazem 10",
-        "A gasolina de carvão com madeira e a de Rocha lunar continuam valendo",
-        "Seus mundos antigos ganham as cavernas na primeira vez que abrir, longe das suas casas, naves e escavações",
-        "Nas salas, todos veem as mesmas cavernas do dono do mundo",
-        "Para jogar com amigos, todos precisam estar na versão 0.20"
+        "A água agora escorre: cave ao lado de um rio ou lago e veja o buraco encher",
+        "Abra canais, alague túneis e faça represas: a água desce, se espalha, enche e transborda",
+        "Tapar a entrada com terra segura a água; cavar mais fundo ao lado puxa ela para baixo",
+        "Lagos novos pelo planeta, com um deles não muito longe de onde você começa",
+        "Dá para nadar e mergulhar nos lagos e na água que você juntou",
+        "O balde agora também pega água: mire na água e toque USAR para encher, mire num lugar e toque USAR para despejar",
+        "Água despejada apaga fogo no capim, nas árvores e em quem estiver em chamas",
+        "Bolsas vazias também carregam água",
+        "Com o balde na mão, USAR não bate mais nos amigos nem nos bichos",
+        "A água que você juntou fica guardada com o mundo",
+        "Seus mundos antigos ganham os lagos na primeira vez que abrir, longe das suas casas, naves e escavações",
+        "Nas salas, todos veem os mesmos lagos e a mesma água",
+        "Para jogar com amigos, todos precisam estar na versão 0.21"
     ]
 }
