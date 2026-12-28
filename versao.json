@@ -1,20 +1,20 @@
 {
-    "codigo": 23,
+    "codigo": 24,
     "minimo": 0,
-    "versao": "0.19",
-    "arquivo": "WorldVox-0.19.apk",
-    "sha256": "93bd4712f87f0dce21efb0c6682a8a1a97c95c113c9a9b404a51447a2fd1ad89",
-    "bytes": 96555282,
+    "versao": "0.20",
+    "arquivo": "WorldVox-0.20.apk",
+    "sha256": "6ac98ccf740ec4709ba704d513417c84a6487e6189e710d2519278cd5aa36d67",
+    "bytes": 96647514,
     "novidades": [
-        "Rios e córregos nascem nas montanhas e correm até o mar",
-        "Cachoeiras: a água cai em degraus nas serras, com espuma, névoa e som que fica mais forte de perto",
-        "Todo mundo novo tem um rio perto de onde você começa",
-        "A correnteza leva você rio abaixo. Dá para nadar contra ela, mas não para subir uma cachoeira",
-        "Dá para descer a cachoeira nadando: a água de baixo segura a queda",
-        "Animais e zumbis andam mais devagar no rio e são levados pela água, que também apaga o fogo deles",
-        "Seus mundos antigos ganham rios na primeira vez que abrir, longe das suas casas, naves e escavações",
-        "Nas salas, todos veem os mesmos rios do dono do mundo",
-        "O céu voltou a ter nuvens, o mar ganhou ondas e o gramado ganhou tons diferentes",
-        "Para jogar com amigos, todos precisam estar na versão 0.19"
+        "Petróleo: 12 cavernas pelo planeta, cada uma com um lago preto borbulhando no fundo",
+        "Procure poças de óleo no chão: elas mostram a entrada do túnel que desce até o lago. Leve uma tocha!",
+        "Todo mundo novo tem uma caverna de petróleo não muito longe de onde você começa",
+        "Balde novo (bancada de ferreiro, 2 lingotes): com ele na mão, mire no lago e toque USAR. Segurando, enche sem parar",
+        "Bancada de refinaria nova, na lista Criar: transforma petróleo em gasolina para a nave",
+        "1 petróleo faz 2 bolsas de gasolina; em lote, 5 fazem 10",
+        "A gasolina de carvão com madeira e a de Rocha lunar continuam valendo",
+        "Seus mundos antigos ganham as cavernas na primeira vez que abrir, longe das suas casas, naves e escavações",
+        "Nas salas, todos veem as mesmas cavernas do dono do mundo",
+        "Para jogar com amigos, todos precisam estar na versão 0.20"
     ]
 }
