@@ -1,21 +1,16 @@
 {
-    "codigo": 26,
+    "codigo": 27,
     "minimo": 0,
-    "versao": "0.22",
-    "arquivo": "WorldVox-0.22.apk",
-    "sha256": "4c8c597457cec7925177f11ff4eb64d095732452491697f473b6b43067e4dea8",
-    "bytes": 96731670,
+    "versao": "0.23",
+    "arquivo": "WorldVox-0.23.apk",
+    "sha256": "290bfaf60c13af573ec903d86c92e610b97fbd9da079aedf284bb7f7e7d4bd73",
+    "bytes": 96805474,
     "novidades": [
-        "O botão de ação agora é um círculo partido ao meio: USAR (pega, abre, come, coloca) e BATER (luta, cava, corta)",
-        "Picareta e machado são usados com as duas mãos, com um golpe novo de corpo inteiro",
-        "Trocar entre picareta e machado ficou fácil: um toque no atalho 2 troca, sem precisar apertar rápido",
-        "Só a picareta cava: soco, espada e machado não tiram mais terra do chão",
-        "O personagem começa mais lento para andar, correr e bater, e fica mais rápido com pontos de Agilidade",
-        "A Agilidade agora vale mais: cada ponto aumenta mais a velocidade dos golpes",
-        "Cachoeiras sem corte: a água da queda continua inteira até o rio",
-        "As cavernas ficaram escuras de verdade: o personagem não ilumina mais em volta, leve uma tocha",
-        "Cavar fundo não mostra mais água do nada: só há água embaixo da terra se ela vier de um rio, lago, do mar ou do seu balde",
-        "Canais cavados a partir da praia enchem com a água do mar",
-        "No computador, a tecla F só usa; o clique esquerdo continua fazendo as duas coisas"
+        "A água que escorre ficou mais leve: o cálculo saiu do caminho do jogo, com menos travadinhas ao cavar perto de rios, lagos e mar",
+        "Se o celular ficar lento com muita água, o jogo diminui sozinho a quantidade de água em movimento e volta quando houver folga",
+        "O desenho da água que escorre ficou mais leve, com o mesmo visual",
+        "O salvamento automático da água não segura mais o jogo",
+        "Mostrar FPS na tela agora mostra também o pior quadro e o tempo gasto com a água",
+        "Nova opção em Configurações > Vídeo: Conta da água, para comparar a nova (leve) com a antiga"
     ]
 }
