@@ -1,16 +1,16 @@
 {
-    "codigo": 27,
+    "codigo": 28,
     "minimo": 0,
-    "versao": "0.23",
-    "arquivo": "WorldVox-0.23.apk",
-    "sha256": "290bfaf60c13af573ec903d86c92e610b97fbd9da079aedf284bb7f7e7d4bd73",
-    "bytes": 96805474,
+    "versao": "0.24",
+    "arquivo": "WorldVox-0.24.apk",
+    "sha256": "9254a1164ececd1d7123cf76964afbc1f460ef98db32dd462209c4c7473091d7",
+    "bytes": 96817022,
     "novidades": [
-        "A água que escorre ficou mais leve: o cálculo saiu do caminho do jogo, com menos travadinhas ao cavar perto de rios, lagos e mar",
-        "Se o celular ficar lento com muita água, o jogo diminui sozinho a quantidade de água em movimento e volta quando houver folga",
-        "O desenho da água que escorre ficou mais leve, com o mesmo visual",
-        "O salvamento automático da água não segura mais o jogo",
-        "Mostrar FPS na tela agora mostra também o pior quadro e o tempo gasto com a água",
-        "Nova opção em Configurações > Vídeo: Conta da água, para comparar a nova (leve) com a antiga"
+        "A água agora tem embalo: faz ondas, bate, volta e se acalma aos poucos",
+        "A água desce ladeiras de verdade e contorna pedras e montes de terra pelos dois lados",
+        "Buracos e canais cavados na margem de rios, lagos e mar enchem bem mais rápido",
+        "A água que desce ladeiras ficou com a superfície lisa, sem os degraus brancos",
+        "O balde despeja a água aos poucos, em meio segundo",
+        "A opção Conta da água, em Configurações > Vídeo, continua lá para comparar com a água antiga"
     ]
 }
