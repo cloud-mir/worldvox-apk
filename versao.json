@@ -1,16 +1,15 @@
 {
-    "codigo": 28,
+    "codigo": 29,
     "minimo": 0,
-    "versao": "0.24",
-    "arquivo": "WorldVox-0.24.apk",
-    "sha256": "9254a1164ececd1d7123cf76964afbc1f460ef98db32dd462209c4c7473091d7",
-    "bytes": 96817022,
+    "versao": "0.25",
+    "arquivo": "WorldVox-0.25.apk",
+    "sha256": "35ddeb3a4809e86cff0b93e78b4890c3b369f1f584c18509aed1f9883e35e9ce",
+    "bytes": 96894062,
     "novidades": [
-        "A água agora tem embalo: faz ondas, bate, volta e se acalma aos poucos",
-        "A água desce ladeiras de verdade e contorna pedras e montes de terra pelos dois lados",
-        "Buracos e canais cavados na margem de rios, lagos e mar enchem bem mais rápido",
-        "A água que desce ladeiras ficou com a superfície lisa, sem os degraus brancos",
-        "O balde despeja a água aos poucos, em meio segundo",
-        "A opção Conta da água, em Configurações > Vídeo, continua lá para comparar com a água antiga"
+        "Paredes, portas e pisos agora seguram a água: casa fechada na beira do rio fica seca",
+        "Porta aberta deixa a água entrar; fechada, segura a água de fora ou de dentro",
+        "Dá para represar a água com paredes: quebrou a parede, a água escapa",
+        "Corrigido: pedaços de água longe da câmera podiam ficar sem aparecer quando havia muitas ondas",
+        "Encher o balde encostado numa parede não pega mais a água do outro lado"
     ]
 }
