@@ -1,18 +1,16 @@
 {
-    "codigo": 32,
+    "codigo": 33,
     "minimo": 0,
-    "versao": "0.28",
-    "arquivo": "WorldVox-0.28.apk",
-    "sha256": "99e5b87f8d65115f565434158738b3552a250d77080a4e1a0c8e7b1a5964b55f",
-    "bytes": 97031966,
+    "versao": "0.29",
+    "arquivo": "WorldVox-0.29.apk",
+    "sha256": "fea48e208fdabec1e38a3afeea8930e0540cfd8d5c846bc41f1c2b7d3ec2792f",
+    "bytes": 97045690,
     "novidades": [
-        "Novo chefe: o Guardião da Luz! Faça o Totem do Guardião na Bancada de ferreiro (5 diamantes e 3 lingotes de ouro) e use-o num lugar aberto",
-        "O Guardião avisa antes de cada golpe: saia do alcance, desvie das bolas de luz e fuja do círculo de runas no chão (ou pule na hora certa)",
-        "Com metade da vida ele se enfurece: fica mais rápido e atira três bolas de uma vez",
-        "Quem vence ganha diamantes, lingotes de ouro, muita experiência e a Chave da Luz",
-        "Mochila com a nova aba CHAVES, que mostra as 6 chaves dimensionais",
-        "Ouro e diamante no fundo das cavernas: leve tocha, picareta de ferro e uma bolsa. O diamante fica mais fundo",
-        "As pedras novas também aparecem nos mundos que você já tem",
-        "O Guardião ainda não aparece em sala: para chamá-lo, jogue sozinho"
+        "O Guardião da Luz agora aparece nas salas: chame-o com o totem e lute junto com seus amigos",
+        "Todos por perto veem o mesmo Guardião, com a mesma vida e os mesmos avisos de golpe",
+        "Quem usou o totem e quem acertou pelo menos um golpe ganham o prêmio e a Chave da Luz",
+        "Se quem chamou sair ou perder a conexão, a luta continua para os outros",
+        "A Chave da Luz que você ganha no mundo de um amigo fica guardada lá, junto com a sua mochila",
+        "Para jogar em sala, todos precisam estar na versão 0.29"
     ]
 }
