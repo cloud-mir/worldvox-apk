@@ -1,15 +1,15 @@
 {
-    "codigo": 30,
+    "codigo": 31,
     "minimo": 0,
-    "versao": "0.26",
-    "arquivo": "WorldVox-0.26.apk",
-    "sha256": "7bb0c489238b5318d75b418c07e3a1c60ea2e17ea2c073711557a710fecb3323",
-    "bytes": 96985214,
+    "versao": "0.27",
+    "arquivo": "WorldVox-0.27.apk",
+    "sha256": "30c5068d4dd0166de42ef59fe484dc0d9ac97284979d4a2e94bed1f70393d244",
+    "bytes": 96999406,
     "novidades": [
-        "Agora dá para represar os rios: feche de margem a margem com terra, parede, porta ou piso e a água sobe atrás da barragem",
-        "Barragem baixa transborda: a água passa por cima",
-        "Quebrou a barragem ou abriu a porta, a represa esvazia e o rio volta ao normal",
-        "A represa continua cheia quando você sai e volta para o seu mundo",
-        "Dá para nadar na represa, com correnteza mais calma que a do rio"
+        "Nas salas, o amigo já entra vendo a sua represa cheia, no mesmo nível que você",
+        "A água do seu mundo é guardada com mais precisão: poças, alagados e represas voltam como você deixou",
+        "Fechou o jogo logo depois de construir a barragem? Ela continua valendo quando você voltar",
+        "Corrigido: um balde despejado enquanto o amigo ainda entrava na sala podia não aparecer para ele",
+        "Para jogar em sala, todos precisam estar na versão 0.27"
     ]
 }
