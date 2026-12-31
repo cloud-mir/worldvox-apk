@@ -1,16 +1,21 @@
 {
-    "codigo": 33,
+    "codigo": 34,
     "minimo": 0,
-    "versao": "0.29",
-    "arquivo": "WorldVox-0.29.apk",
-    "sha256": "fea48e208fdabec1e38a3afeea8930e0540cfd8d5c846bc41f1c2b7d3ec2792f",
-    "bytes": 97045690,
+    "versao": "0.30",
+    "arquivo": "WorldVox-0.30.apk",
+    "sha256": "13bc68f426d5e094882528d2c2e24691035b7ac86f5c77c4063e82161ee88f2f",
+    "bytes": 97171770,
     "novidades": [
-        "O Guardião da Luz agora aparece nas salas: chame-o com o totem e lute junto com seus amigos",
-        "Todos por perto veem o mesmo Guardião, com a mesma vida e os mesmos avisos de golpe",
-        "Quem usou o totem e quem acertou pelo menos um golpe ganham o prêmio e a Chave da Luz",
-        "Se quem chamou sair ou perder a conexão, a luta continua para os outros",
-        "A Chave da Luz que você ganha no mundo de um amigo fica guardada lá, junto com a sua mochila",
-        "Para jogar em sala, todos precisam estar na versão 0.29"
+        "Duas classes novas a partir do nível 30: Mago (fogo, gelo e raios) e Arqueiro (flechas de luz), com 5 habilidades e um ultimato cada",
+        "Agora dá para trocar de classe quando quiser, tocando em \"Nv\"",
+        "Cansaço: durma! Quem passa muitos dias acordado vê coisas que não existem, tem apagões e pode desmaiar",
+        "Barra de energia embaixo da fome, e quadradinhos no alto da tela com os efeitos bons e ruins (toque para ver o que fazem)",
+        "Cadeado com senha para portas e baús, feito na bancada de ferreiro",
+        "Sua nave do seu jeito: escolha as cores e dê um nome a ela",
+        "Pegadas na areia e na neve",
+        "Muito ferido, você manca, geme e pinga sangue",
+        "Nas salas, a vida do amigo aparece embaixo do nome dele",
+        "Aba DESEMPENHO nas configurações: se o jogo travar, tire uma foto dela",
+        "Para jogar em sala, todos devem atualizar: versões antigas não respeitam os cadeados"
     ]
 }
