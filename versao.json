@@ -1,23 +1,15 @@
 {
-    "codigo": 35,
+    "codigo": 36,
     "minimo": 0,
-    "versao": "0.31",
-    "arquivo": "WorldVox-0.31.apk",
-    "sha256": "65cdeb819119167a638f99261738888e47a42c6227f63402d77e0929b8c76e26",
-    "bytes": 97755486,
+    "versao": "0.32",
+    "arquivo": "WorldVox-0.32.apk",
+    "sha256": "6876dda2fc235bfef8304c1e81a79463cb83c474c9fe93a1f32e7ae5801dfa0b",
+    "bytes": 97763232,
     "novidades": [
-        "Planeta Cubo: voe até lá com a nave, cave, coloque blocos e conheça os biomas e as criaturas de cada face",
-        "Lua Cubo: pouse lá também, mas fique de olho no oxigênio",
-        "O que você constrói no Planeta Cubo fica salvo (por enquanto, só dá para ir fora das salas)",
-        "Cinco chefes novos, cada um com seu totem, seu poder e sua chave",
-        "Quanto mais amigos na luta, mais forte fica o chefe",
-        "Cena de abertura com narração no primeiro mundo. Para rever: menu de pausa, REVER A INTRODUÇÃO",
-        "Nave com cabine 3D na primeira pessoa",
-        "Carona: nas salas, chegue perto da nave de um amigo e aperte USAR para ir junto",
-        "Aba CORPO na criação do personagem: músculos, altura, ombros e muito mais, e agora ele tem voz",
-        "Armaduras aparecem ajustadas no corpo, e zumbis de nível 15 podem vir com armadura",
-        "Ícones 3D para os itens da mochila",
-        "A cama agora tem dono: nas salas, cada um usa a sua",
-        "Para jogar em sala, todos devem atualizar: versões antigas não conhecem os chefes novos"
+        "Códigos no chat: o dono da sala digita /iniciar e todos na sala podem usar",
+        "/summon nave: põe uma nave de tanque cheio perto de você",
+        "/list mostra todos os códigos do jogo, e /summon mostra os códigos de invocar",
+        "O botão CHAT aparece também quando você joga sozinho, para usar os códigos",
+        "Para usar os códigos em sala, todos devem atualizar"
     ]
 }
