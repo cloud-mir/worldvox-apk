@@ -1,15 +1,17 @@
 {
-    "codigo": 39,
+    "codigo": 40,
     "minimo": 0,
-    "versao": "0.35",
-    "arquivo": "WorldVox-0.35.apk",
-    "sha256": "6a7bb99a62cfe4af1115f34515291612f4fb1f24831bbebb985e796407ee9612",
-    "url": "https://github.com/cloud-mir/worldvox-apk/releases/download/v0.35/WorldVox-0.35.apk",
-    "bytes": 99861084,
+    "versao": "0.36",
+    "arquivo": "WorldVox-0.36.apk",
+    "sha256": "de16997912eb55c69b21f6fbed4dd1c99be56a6ee22c32b10829df6813929665",
+    "url": "https://github.com/cloud-mir/worldvox-apk/releases/download/v0.36/WorldVox-0.36.apk",
+    "bytes": 99875828,
     "novidades": [
-        "Na 1ª pessoa, a espada agora faz os mesmos quatro golpes da 3ª pessoa, na mesma ordem",
-        "Na 1ª pessoa, o dano da espada entra no momento em que a lâmina passa, igual à 3ª pessoa",
-        "A tocha também ganhou os golpes completos na 1ª pessoa",
-        "A câmera fica mais firme durante os golpes na 1ª pessoa"
+        "Dormir na cama agora é uma cena: o personagem senta e deita sozinho, a vista embaça, os olhos fecham e abrem de manhã",
+        "Na 1ª pessoa, deitado na cama, você vê o próprio corpo e os pés",
+        "Nas salas, a noite só passa quando todos os jogadores estiverem deitados em suas camas; a tela mostra quem falta",
+        "Você vê os amigos deitados na cama deles",
+        "Botão LEVANTAR para sair da cama antes de dormir; um ataque também acorda você",
+        "Corrigido: quem morria lutando às vezes ficava em pé, em posição de luta"
     ]
 }
