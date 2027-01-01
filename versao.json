@@ -1,15 +1,16 @@
 {
-    "codigo": 36,
+    "codigo": 37,
     "minimo": 0,
-    "versao": "0.32",
-    "arquivo": "WorldVox-0.32.apk",
-    "sha256": "6876dda2fc235bfef8304c1e81a79463cb83c474c9fe93a1f32e7ae5801dfa0b",
-    "bytes": 97763232,
+    "versao": "0.33",
+    "arquivo": "WorldVox-0.33.apk",
+    "sha256": "3a9fd034298f3df4833472b714632a7c2b394e30e0783028af31a0bad7d19a26",
+    "bytes": 99775784,
     "novidades": [
-        "Códigos no chat: o dono da sala digita /iniciar e todos na sala podem usar",
-        "/summon nave: põe uma nave de tanque cheio perto de você",
-        "/list mostra todos os códigos do jogo, e /summon mostra os códigos de invocar",
-        "O botão CHAT aparece também quando você joga sozinho, para usar os códigos",
-        "Para usar os códigos em sala, todos devem atualizar"
+        "Mar com ondas de verdade, que chegam na praia, quebram, fazem espuma e recuam",
+        "A água reflete o céu, as nuvens, as montanhas e as árvores, também nos rios e lagos",
+        "Pular na água levanta gotas e faz ondas em volta; nadar e andar no raso fazem anéis",
+        "Quem nada no fundo do mar sobe e desce com as ondas",
+        "Som de água também ao pular e andar no raso",
+        "Novas opções em Configurações, Vídeo: Ondas do mar e Reflexo na água (desligue se o celular ficar lento)"
     ]
 }
