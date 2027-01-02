@@ -1,17 +1,16 @@
 {
-    "codigo": 40,
+    "codigo": 41,
     "minimo": 0,
-    "versao": "0.36",
-    "arquivo": "WorldVox-0.36.apk",
-    "sha256": "de16997912eb55c69b21f6fbed4dd1c99be56a6ee22c32b10829df6813929665",
-    "url": "https://github.com/cloud-mir/worldvox-apk/releases/download/v0.36/WorldVox-0.36.apk",
-    "bytes": 99875828,
+    "versao": "0.37",
+    "arquivo": "WorldVox-0.37.apk",
+    "sha256": "6f7ca08ce028c1220ddad850f77a6c9c7a3c0ec4291f97b9358be4f58a28d33e",
+    "url": "https://github.com/cloud-mir/worldvox-apk/releases/download/v0.37/WorldVox-0.37.apk",
+    "bytes": 100898976,
     "novidades": [
-        "Dormir na cama agora é uma cena: o personagem senta e deita sozinho, a vista embaça, os olhos fecham e abrem de manhã",
-        "Na 1ª pessoa, deitado na cama, você vê o próprio corpo e os pés",
-        "Nas salas, a noite só passa quando todos os jogadores estiverem deitados em suas camas; a tela mostra quem falta",
-        "Você vê os amigos deitados na cama deles",
-        "Botão LEVANTAR para sair da cama antes de dormir; um ataque também acorda você",
-        "Corrigido: quem morria lutando às vezes ficava em pé, em posição de luta"
+        "Deitar na cama ficou natural: o personagem senta, apoia as mãos no colchão, dobra os cotovelos e só então se deita",
+        "Três posições de descanso: mãos sobre a barriga, uma mão na barriga e outra no colchão, ou os braços soltos ao lado do corpo",
+        "Ao levantar, ele se vira, empurra o colchão com os braços, senta e fica de pé",
+        "Na 1ª pessoa, a vista na cama foi refeita: você vê suas mãos, a barriga e os pés, e o corpo não aparece mais sem cabeça",
+        "A mochila e as ferramentas guardadas somem enquanto você está na cama"
     ]
 }
